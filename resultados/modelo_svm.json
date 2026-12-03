@@ -1,0 +1,44 @@
+{
+  "modelo": "SVM lineal",
+  "kernel": "linear",
+  "mejores_parametros": {
+    "svm_lineal__estimator__C": 100.0,
+    "svm_lineal__estimator__class_weight": "balanced"
+  },
+  "mejor_f1_macro_cv": 0.9610443411629335,
+  "grid_search": {
+    "C": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "class_weight": [
+      null,
+      "balanced"
+    ],
+    "validacion_cruzada": "5-fold estratificada",
+    "metrica_seleccion": "F1 macro"
+  },
+  "codificacion": "One-Hot por posición del dígito",
+  "calibracion": "sigmoid, validación cruzada de 3 particiones",
+  "particion": {
+    "entrenamiento": 0.7,
+    "validacion": 0.15,
+    "prueba": 0.15
+  },
+  "random_seed": 42,
+  "features": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "d5",
+    "d6"
+  ],
+  "clases": [
+    "Sur",
+    "Norte"
+  ],
+  "registros_binarios": 1214
+}

@@ -1,0 +1,4 @@
+modelo	conjunto	accuracy	precision_norte	recall_norte	f1_norte	f1_macro	f1_weighted	roc_auc	brier
+SVM lineal	validacion	0.93956	1	0.887755	0.940541	0.939544	0.939621	0.955539	0.058822
+SVM lineal	prueba_modelo_train	0.978142	1	0.959184	0.979167	0.978089	0.978166	0.976831	0.031906
+SVM lineal	prueba_final	0.961749	0.950495	0.979592	0.964824	0.961454	0.961693	0.979592	0.033933

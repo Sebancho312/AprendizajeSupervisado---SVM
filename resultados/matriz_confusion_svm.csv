@@ -1,0 +1,4 @@
+﻿modelo,conjunto,TN_sur,FP_sur_como_norte,FN_norte_como_sur,TP_norte
+SVM lineal,validacion,84,0,11,87
+SVM lineal,prueba_modelo_train,85,0,4,94
+SVM lineal,prueba_final,80,5,2,96
